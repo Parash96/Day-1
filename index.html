@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hemp: A Plant with Purpose</title>
+  <style>
+    :root {
+      --cream: #f7f3e8;
+      --green: #234e38;
+      --sage: #78966c;
+      --gold: #dcae54;
+      --ink: #1f2b23;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: Georgia, "Times New Roman", serif;
+      color: var(--ink);
+      background: var(--cream);
+    }
+
+    header {
+      min-height: 420px;
+      display: grid;
+      place-items: center;
+      text-align: center;
+      padding: 64px 24px;
+      color: white;
+      background:
+        linear-gradient(rgba(35, 78, 56, 0.82), rgba(35, 78, 56, 0.82)),
+        repeating-linear-gradient(45deg, #315f45 0, #315f45 8px, #3a694d 8px, #3a694d 16px);
+    }
+
+    .hero {
+      max-width: 760px;
+    }
+
+    .eyebrow {
+      color: #e9c987;
+      font-family: Arial, sans-serif;
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+    }
+
+    h1 {
+      margin: 14px 0 18px;
+      font-size: clamp(3rem, 8vw, 5.8rem);
+      line-height: 0.94;
+      letter-spacing: -0.04em;
+    }
+
+    .hero p {
+      max-width: 590px;
+      margin: 0 auto;
+      font-size: clamp(1.05rem, 2vw, 1.25rem);
+      line-height: 1.7;
+    }
+
+    main {
+      max-width: 1080px;
+      margin: 0 auto;
+      padding: 70px 24px;
+    }
+
+    .intro {
+      max-width: 730px;
+      margin: 0 auto 44px;
+      text-align: center;
+    }
+
+    .intro h2,
+    .benefit h3 {
+      color: var(--green);
+    }
+
+    .intro h2 {
+      margin: 0 0 12px;
+      font-size: clamp(2rem, 4vw, 3rem);
+    }
+
+    .intro p {
+      margin: 0;
+      line-height: 1.7;
+    }
+
+    .benefits {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+    }
+
+    .benefit {
+      min-height: 245px;
+      padding: 30px;
+      border: 1px solid #d9d2bb;
+      border-radius: 4px;
+      background: #fffdf6;
+    }
+
+    .number {
+      display: inline-grid;
+      width: 42px;
+      height: 42px;
+      place-items: center;
+      border-radius: 50%;
+      color: var(--green);
+      background: var(--gold);
+      font-family: Arial, sans-serif;
+      font-weight: 700;
+    }
+
+    .benefit h3 {
+      margin: 20px 0 10px;
+      font-size: 1.35rem;
+    }
+
+    .benefit p {
+      margin: 0;
+      line-height: 1.65;
+    }
+
+    footer {
+      padding: 28px 24px;
+      text-align: center;
+      color: #edf4ed;
+      background: var(--green);
+      font-family: Arial, sans-serif;
+      font-size: 0.88rem;
+    }
+
+    @media (max-width: 760px) {
+      header {
+        min-height: 360px;
+      }
+
+      .benefits {
+        grid-template-columns: 1fr;
+      }
+
+      main {
+        padding-top: 48px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="hero">
+      <span class="eyebrow">A versatile natural resource</span>
+      <h1>Hemp</h1>
+      <p>A fast-growing plant that can help create useful products while supporting more sustainable choices.</p>
+    </div>
+  </header>
+
+  <main>
+    <section class="intro">
+      <h2>Why hemp matters</h2>
+      <p>Hemp is a variety of the Cannabis sativa plant grown for its fiber, seeds, and oil. It can be used across many industries with relatively few inputs.</p>
+    </section>
+
+    <section class="benefits" aria-label="Benefits of hemp">
+      <article class="benefit">
+        <span class="number">01</span>
+        <h3>Sustainable materials</h3>
+        <p>Hemp fiber can be used to make textiles, rope, paper, insulation, and durable building composites.</p>
+      </article>
+
+      <article class="benefit">
+        <span class="number">02</span>
+        <h3>Low-impact farming</h3>
+        <p>Hemp grows quickly, often requires less water and fewer pesticides than other crops, and can enrich soil structure.</p>
+      </article>
+
+      <article class="benefit">
+        <span class="number">03</span>
+        <h3>Everyday versatility</h3>
+        <p>Hemp seeds provide protein and nutritious oils, while hemp oil and fiber support products from food to cosmetics.</p>
+      </article>
+    </section>
+  </main>
+
+  <footer>
+    Hemp: strong, versatile, and full of possibility.
+  </footer>
+</body>
+</html>
